@@ -1,0 +1,224 @@
+{
+  "clips": [
+    {
+      "id": "cam1",
+      "file": "cam1.mp4",
+      "true_source": "CAMERA",
+      "start_s": 0.0,
+      "end_s": 5.0,
+      "duration_s": 5.0,
+      "fps": 30.0,
+      "size": [
+        960,
+        540
+      ],
+      "sha256": "ccbd703c7440230489d7c90687a90bf11146abfe12153dde34b374621c496a28",
+      "origin": {
+        "kind": "camera",
+        "captured_by": "student phone",
+        "source_file": "../camera-originals/cam1.mp4",
+        "preprocess": "autorotate; scale 960x540 lanczos; libx264 medium CRF23 yuv420p; AAC 128k; metadata stripped",
+        "captured_on": "2026-12-18",
+        "scene": "still life, sunglasses (indoor)",
+        "device": "student phone camera"
+      }
+    },
+    {
+      "id": "cam2",
+      "file": "cam2.mp4",
+      "true_source": "CAMERA",
+      "start_s": 0.0,
+      "end_s": 4.5,
+      "duration_s": 4.5,
+      "fps": 30.0,
+      "size": [
+        960,
+        540
+      ],
+      "sha256": "78340cee0882ae463ddbc51f37b7c2eea5b6368e1dc93f46de9831bae7cfaf06",
+      "origin": {
+        "kind": "camera",
+        "captured_by": "student phone",
+        "source_file": "../camera-originals/cam2.mp4",
+        "preprocess": "autorotate; scale 960x540 lanczos; libx264 medium CRF23 yuv420p; AAC 128k; metadata stripped",
+        "captured_on": "2026-12-18",
+        "scene": "stadium and street, walking pedestrians",
+        "device": "student phone camera"
+      }
+    },
+    {
+      "id": "cam3",
+      "file": "cam3.mp4",
+      "true_source": "CAMERA",
+      "start_s": 0.0,
+      "end_s": 4.7,
+      "duration_s": 4.7,
+      "fps": 30.0,
+      "size": [
+        960,
+        540
+      ],
+      "sha256": "9e3acbcc01148dddf11caaba03eb842a3adecad133eefac5dbbb7ee57f0cebfb",
+      "origin": {
+        "kind": "camera",
+        "captured_by": "student phone",
+        "source_file": "../camera-originals/cam3.mp4",
+        "preprocess": "autorotate; scale 960x540 lanczos; libx264 medium CRF23 yuv420p; AAC 128k; metadata stripped",
+        "captured_on": "2026-12-18",
+        "scene": "covered walkway, many pedestrians",
+        "device": "student phone camera"
+      }
+    },
+    {
+      "id": "cam4",
+      "file": "cam4.mp4",
+      "true_source": "CAMERA",
+      "start_s": 0.0,
+      "end_s": 7.0,
+      "duration_s": 7.0,
+      "fps": 30.0,
+      "size": [
+        960,
+        540
+      ],
+      "sha256": "bd214ffdabc51d0e1d5d0095b4d60c0f3517066af9ac3d301d093b4f566576cd",
+      "origin": {
+        "kind": "camera",
+        "captured_by": "student phone",
+        "source_file": "../camera-originals/cam4.mp4",
+        "preprocess": "autorotate; scale 960x540 lanczos; libx264 medium CRF23 yuv420p; AAC 128k; metadata stripped",
+        "captured_on": "2026-12-18",
+        "scene": "moving camera, trees along street",
+        "device": "student phone camera"
+      }
+    },
+    {
+      "id": "cam5",
+      "file": "cam5.mp4",
+      "true_source": "CAMERA",
+      "start_s": 0.0,
+      "end_s": 7.0,
+      "duration_s": 7.0,
+      "fps": 30.0,
+      "size": [
+        960,
+        540
+      ],
+      "sha256": "9eb98522be23dd77ecefb7ee1bbdd96e123bd6448194bf8ea1542562a29187a0",
+      "origin": {
+        "kind": "camera",
+        "captured_by": "student phone",
+        "source_file": "../camera-originals/cam5.mp4",
+        "preprocess": "autorotate; scale 960x540 lanczos; libx264 medium CRF23 yuv420p; AAC 128k; metadata stripped",
+        "captured_on": "2026-12-18",
+        "scene": "potted plant in wind (portrait phone capture, rotation -90 baked in)",
+        "device": "student phone camera"
+      }
+    },
+    {
+      "id": "pv1",
+      "file": "pv1.mp4",
+      "true_source": "AI",
+      "start_s": 0.5,
+      "end_s": 5.5,
+      "duration_s": 5.0,
+      "fps": 24.0,
+      "size": [
+        960,
+        540
+      ],
+      "sha256": "0b4bc644fea781201997ed86d775e225654590eea99d16947a4476108c6e81d3",
+      "origin": {
+        "kind": "pv_excerpt",
+        "pv_sha256": "b016e191cbb7e5db1e64e24ed434a82530b448f6f4d28bf2d8674a58dbe981fa",
+        "pv_start_s": 0.5,
+        "pv_duration_s": 5.0,
+        "preprocess": "autorotate; scale 960x540 lanczos; libx264 medium CRF23 yuv420p; AAC 128k; metadata stripped"
+      }
+    },
+    {
+      "id": "pv2",
+      "file": "pv2.mp4",
+      "true_source": "AI",
+      "start_s": 7.0,
+      "end_s": 12.0,
+      "duration_s": 5.0,
+      "fps": 24.0,
+      "size": [
+        960,
+        540
+      ],
+      "sha256": "dcd6ab604df2c894bb80d18f9cf2dce97c54c5c70696c9c8525c52e6a9cae29c",
+      "origin": {
+        "kind": "pv_excerpt",
+        "pv_sha256": "b016e191cbb7e5db1e64e24ed434a82530b448f6f4d28bf2d8674a58dbe981fa",
+        "pv_start_s": 7.0,
+        "pv_duration_s": 5.0,
+        "preprocess": "autorotate; scale 960x540 lanczos; libx264 medium CRF23 yuv420p; AAC 128k; metadata stripped"
+      }
+    },
+    {
+      "id": "pv3",
+      "file": "pv3.mp4",
+      "true_source": "AI",
+      "start_s": 13.5,
+      "end_s": 18.5,
+      "duration_s": 5.0,
+      "fps": 24.0,
+      "size": [
+        960,
+        540
+      ],
+      "sha256": "55ccd5947e6dbb5246cd66ef95e524ed3d1cd6cbe1cb238927f9c4eae5f7ab72",
+      "origin": {
+        "kind": "pv_excerpt",
+        "pv_sha256": "b016e191cbb7e5db1e64e24ed434a82530b448f6f4d28bf2d8674a58dbe981fa",
+        "pv_start_s": 13.5,
+        "pv_duration_s": 5.0,
+        "preprocess": "autorotate; scale 960x540 lanczos; libx264 medium CRF23 yuv420p; AAC 128k; metadata stripped"
+      }
+    },
+    {
+      "id": "pv4",
+      "file": "pv4.mp4",
+      "true_source": "AI",
+      "start_s": 20.0,
+      "end_s": 25.0,
+      "duration_s": 4.983,
+      "fps": 24.08026755852843,
+      "size": [
+        960,
+        540
+      ],
+      "sha256": "3bda7f92eff63de7360e00c8c0b4f7f6300fa566db261322b634ebb34af36078",
+      "origin": {
+        "kind": "pv_excerpt",
+        "pv_sha256": "b016e191cbb7e5db1e64e24ed434a82530b448f6f4d28bf2d8674a58dbe981fa",
+        "pv_start_s": 20.0,
+        "pv_duration_s": 5.0,
+        "preprocess": "autorotate; scale 960x540 lanczos; libx264 medium CRF23 yuv420p; AAC 128k; metadata stripped"
+      }
+    },
+    {
+      "id": "pv5",
+      "file": "pv5.mp4",
+      "true_source": "AI",
+      "start_s": 26.5,
+      "end_s": 31.5,
+      "duration_s": 4.983,
+      "fps": 23.879598662207357,
+      "size": [
+        960,
+        540
+      ],
+      "sha256": "c01e3f90016ebe728835bae11cf9e650a0ad43bad11564a7d418c2ef76dac382",
+      "origin": {
+        "kind": "pv_excerpt",
+        "pv_sha256": "b016e191cbb7e5db1e64e24ed434a82530b448f6f4d28bf2d8674a58dbe981fa",
+        "pv_start_s": 26.5,
+        "pv_duration_s": 5.0,
+        "preprocess": "autorotate; scale 960x540 lanczos; libx264 medium CRF23 yuv420p; AAC 128k; metadata stripped"
+      }
+    }
+  ]
+}

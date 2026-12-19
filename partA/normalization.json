@@ -1,0 +1,37 @@
+{
+  "procedure": "CS253 Project 2 Task 1 input standardization",
+  "generated_utc": "2026-12-16T07:41:17.899444+00:00",
+  "tools": {
+    "python": "3.13.7",
+    "Pillow": "12.3.0"
+  },
+  "source_image": {
+    "path": "../project1-resources/character.png",
+    "sha256": "5aeb8330dfd85bc9f024ba934524a520e743c2f3f939688f10389beb09c68da5",
+    "bytes": 5987633
+  },
+  "source_text": {
+    "path": "../project1-resources/character-background.txt",
+    "sha256": "461a76a54f6bf57d8307f7d711da451f177311026fa7a62a557ad1d0c6b6fb9d",
+    "bytes": 447
+  },
+  "normalized_image": {
+    "path": "normalized.png",
+    "sha256": "fd68afa4d85d0d26bd826852857713828bdad04e3f565b2ea1dcc99af71f7149",
+    "bytes": 6206551,
+    "mode": "RGB",
+    "width": 2496,
+    "height": 1664,
+    "exif_orientation_applied": true,
+    "alpha_preserved": false
+  },
+  "description": {
+    "path": "description.txt",
+    "sha256": "461a76a54f6bf57d8307f7d711da451f177311026fa7a62a557ad1d0c6b6fb9d",
+    "bytes": 447,
+    "characters": 447,
+    "encoding": "UTF-8 without BOM",
+    "line_ending_policy": "one leading BOM removed (second rejected); CRLF and lone CR replaced with LF; all other whitespace, Unicode composition and final-newline presence preserved"
+  },
+  "grading_note": "PNG compression choices may change the file hash without changing decoded pixels; decoded pixels and exact text bytes are authoritative."
+}
