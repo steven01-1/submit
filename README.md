@@ -1,5 +1,3 @@
-# CS253 Project 2 — Submission Layout
-
 ## partA/ — Project 2A: Pixel Transport (40 pts)
 
 | File | Notes |
